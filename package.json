@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "server": "tsx server/src/app.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
